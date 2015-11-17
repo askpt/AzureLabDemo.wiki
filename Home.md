@@ -4,11 +4,11 @@ Welcome to the ISEP-AzureLabDemo wiki!
 
 In this guide, you will learn how to quickly publish websites to your Azure profile in three different ways:
 
-1. Using the publish profile in Visual Studio 2015 (see)[PublishProfile]
+1. Using the publish profile in Visual Studio 2015 (see)[https://github.com/askpt/ISEP-AzureLabDemo/wiki/PublishProfile]
 
-2. Using some FTP client (like FileZilla) (see)[PublishFtp]
+2. Using some FTP client (like FileZilla) (see)[https://github.com/askpt/ISEP-AzureLabDemo/wiki/PublishFtp]
 
-3. Using the Continuous Integration and GitHub (see)[PublishCI]
+3. Using the Continuous Integration and GitHub (see)[https://github.com/askpt/ISEP-AzureLabDemo/wiki/PublishCI]
 
 
 For this demo is required that you have:
