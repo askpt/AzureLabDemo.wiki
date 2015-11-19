@@ -13,3 +13,16 @@
 
 5. When this process is finished, you will be redirected to the **dashboard** with a tile informing that your app is creating.
 ![Creating](http://www.github.com/askpt/ISEP-AzureLabDemo/wiki/PublishProfile_Res/Creating.png)
+![Finished](http://www.github.com/askpt/ISEP-AzureLabDemo/wiki/PublishProfile_Res/Finished.png)
+
+6. Download the **publish profile** and save it to your hard drive.
+![Finished](http://www.github.com/askpt/ISEP-AzureLabDemo/wiki/PublishProfile_Res/Download.png)
+
+7. Using the given project that could be downloaded [here](https://github.com/askpt/ISEP-AzureLabDemo), open it in your Visual Studio.
+
+8. Right click in the project and choose the option **Publish**, and in the publish target, please choose **Import**
+![Publish](http://www.github.com/askpt/ISEP-AzureLabDemo/wiki/PublishProfile_Res/Publish.png)
+![PublishTarget](http://www.github.com/askpt/ISEP-AzureLabDemo/wiki/PublishProfile_Res/PublishTarget.png)
+
+9. Find the file that you just downloaded from the **Azure** and select **Publish**. In the end, your project will be deployed in Azure.
+![PublishFinal](http://www.github.com/askpt/ISEP-AzureLabDemo/wiki/PublishProfile_Res/PublishFinal.png)
