@@ -1,6 +1,6 @@
-# ISEP-AzureLabDemo 21/11/2015
+# AzureLabDemo 
 
-Welcome to the ISEP-AzureLabDemo wiki!
+Welcome to the AzureLabDemo wiki!
 
 In this guide, you will learn how to quickly publish websites to your Azure profile in three different ways:
 
